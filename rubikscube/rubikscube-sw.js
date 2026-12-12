@@ -1,4 +1,4 @@
-const cacheName = "rubikscube-2026-11-09";
+const cacheName = "rubikscube-2026-12-13";
 const contentToCache = [
 	"rubikscube.html",
 	"rubikscube.webmanifest",
